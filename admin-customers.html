@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customers - VROOMIFY Admin</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="admin-style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="admin-container">
+        <div class="admin-sidebar">
+            <div class="sidebar-header">
+                <h2><i class="fas fa-car"></i> VROOMIFY Admin</h2>
+            </div>
+            <nav class="sidebar-menu">
+                <a href="admin-dashboard.html" class="menu-item">
+                    <i class="fas fa-tachometer-alt"></i>
+                    <span class="menu-text">Dashboard</span>
+                </a>
+                <a href="admin-cars.html" class="menu-item">
+                    <i class="fas fa-car"></i>
+                    <span class="menu-text">Car Fleet</span>
+                </a>
+                <a href="admin-bookings.html" class="menu-item">
+                    <i class="fas fa-calendar-check"></i>
+                    <span class="menu-text">Bookings</span>
+                </a>
+                <a href="admin-customers.html" class="menu-item active">
+                    <i class="fas fa-users"></i>
+                    <span class="menu-text">Customers</span>
+                </a>
+                <a href="admin-settings.html" class="menu-item">
+                    <i class="fas fa-cog"></i>
+                    <span class="menu-text">Settings</span>
+                </a>
+                <a href="index.html" class="menu-item">
+                    <i class="fas fa-globe"></i>
+                    <span class="menu-text">View Website</span>
+                </a>
+                <a href="#" class="menu-item">
+                    <i class="fas fa-sign-out-alt"></i>
+                    <span class="menu-text">Logout</span>
+                </a>
+            </nav>
+        </div>
+
+        <div class="admin-main">
+            <header class="admin-header">
+                <div class="header-left">
+                    <h1>Customer Management</h1>
+                </div>
+                <div class="header-right">
+                    <div class="user-info">
+                        <div class="user-avatar">AJ</div>
+                        <span>Admin User</span>
+                    </div>
+                </div>
+            </header>
+
+            <div class="admin-content">
+                <div class="data-table">
+                    <div class="table-header">
+                        <h3>All Customers</h3>
+                        <div class="table-actions">
+                            <button class="btn btn-primary">
+                                <i class="fas fa-plus"></i> Add Customer
+                            </button>
+                            <button class="btn btn-success">
+                                <i class="fas fa-envelope"></i> Send Email
+                            </button>
+                        </div>
+                    </div>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Customer ID</th>
+                                <th>Name</th>
+                                <th>Email</th>
+                                <th>Phone</th>
+                                <th>Total Bookings</th>
+                                <th>Member Since</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>#CUS001</td>
+                                <td>John Smith</td>
+                                <td>john.smith@email.com</td>
+                                <td>+971 50 123 4567</td>
+                                <td>5</td>
+                                <td>2023-05-15</td>
+                                <td><span class="status-badge status-confirmed">Active</span></td>
+                                <td>
+                                    <button class="btn btn-sm btn-primary">View</button>
+                                    <button class="btn btn-sm btn-warning">Edit</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>#CUS002</td>
+                                <td>Sarah Johnson</td>
+                                <td>sarah.j@email.com</td>
+                                <td>+971 55 234 5678</td>
+                                <td>2</td>
+                                <td>2023-08-22</td>
+                                <td><span class="status-badge status-confirmed">Active</span></td>
+                                <td>
+                                    <button class="btn btn-sm btn-primary">View</button>
+                                    <button class="btn btn-sm btn-warning">Edit</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>#CUS003</td>
+                                <td>Mike Wilson</td>
+                                <td>mike.wilson@email.com</td>
+                                <td>+971 52 345 6789</td>
+                                <td>3</td>
+                                <td>2023-06-10</td>
+                                <td><span class="status-badge status-confirmed">Active</span></td>
+                                <td>
+                                    <button class="btn btn-sm btn-primary">View</button>
+                                    <button class="btn btn-sm btn-warning">Edit</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>#CUS004</td>
+                                <td>Emma Davis</td>
+                                <td>emma.davis@email.com</td>
+                                <td>+971 56 456 7890</td>
+                                <td>1</td>
+                                <td>2023-11-05</td>
+                                <td><span class="status-badge status-pending">New</span></td>
+                                <td>
+                                    <button class="btn btn-sm btn-primary">View</button>
+                                    <button class="btn btn-sm btn-warning">Edit</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>#CUS005</td>
+                                <td>Robert Brown</td>
+                                <td>robert.b@email.com</td>
+                                <td>+971 54 567 8901</td>
+                                <td>0</td>
+                                <td>2023-12-18</td>
+                                <td><span class="status-badge status-cancelled">Inactive</span></td>
+                                <td>
+                                    <button class="btn btn-sm btn-primary">View</button>
+                                    <button class="btn btn-sm btn-warning">Edit</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="admin-script.js"></script>
+    <script src="admin-login.js"></script>
+</html>

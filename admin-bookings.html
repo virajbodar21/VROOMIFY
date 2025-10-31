@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookings - VROOMIFY Admin</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="admin-style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="admin-container">
+        <div class="admin-sidebar">
+            <div class="sidebar-header">
+                <h2><i class="fas fa-car"></i> VROOMIFY Admin</h2>
+            </div>
+            <nav class="sidebar-menu">
+                <a href="admin-dashboard.html" class="menu-item">
+                    <i class="fas fa-tachometer-alt"></i>
+                    <span class="menu-text">Dashboard</span>
+                </a>
+                <a href="admin-cars.html" class="menu-item">
+                    <i class="fas fa-car"></i>
+                    <span class="menu-text">Car Fleet</span>
+                </a>
+                <a href="admin-bookings.html" class="menu-item active">
+                    <i class="fas fa-calendar-check"></i>
+                    <span class="menu-text">Bookings</span>
+                </a>
+                <a href="admin-customers.html" class="menu-item">
+                    <i class="fas fa-users"></i>
+                    <span class="menu-text">Customers</span>
+                </a>
+                <a href="admin-settings.html" class="menu-item">
+                    <i class="fas fa-cog"></i>
+                    <span class="menu-text">Settings</span>
+                </a>
+                <a href="index.html" class="menu-item">
+                    <i class="fas fa-globe"></i>
+                    <span class="menu-text">View Website</span>
+                </a>
+                <a href="#" class="menu-item">
+                    <i class="fas fa-sign-out-alt"></i>
+                    <span class="menu-text">Logout</span>
+                </a>
+            </nav>
+        </div>
+
+        <div class="admin-main">
+            <header class="admin-header">
+                <div class="header-left">
+                    <h1>Booking Management</h1>
+                </div>
+                <div class="header-right">
+                    <div class="user-info">
+                        <div class="user-avatar">AJ</div>
+                        <span>Admin User</span>
+                    </div>
+                </div>
+            </header>
+
+            <div class="admin-content">
+                <div class="data-table">
+                    <div class="table-header">
+                        <h3>All Bookings</h3>
+                        <div class="table-actions">
+                            <button class="btn btn-primary">
+                                <i class="fas fa-plus"></i> New Booking
+                            </button>
+                            <button class="btn btn-success">
+                                <i class="fas fa-download"></i> Export
+                            </button>
+                        </div>
+                    </div>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Booking ID</th>
+                                <th>Customer</th>
+                                <th>Car</th>
+                                <th>Pickup Date</th>
+                                <th>Return Date</th>
+                                <th>Total Amount</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>#BK001</td>
+                                <td>John Smith</td>
+                                <td>Mercedes G Wagon</td>
+                                <td>2024-01-15</td>
+                                <td>2024-01-20</td>
+                                <td>AED 7,500</td>
+                                <td><span class="status-badge status-confirmed">Confirmed</span></td>
+                                <td>
+                                    <button class="btn btn-sm btn-primary">View</button>
+                                    <button class="btn btn-sm btn-warning">Edit</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>#BK002</td>
+                                <td>Sarah Johnson</td>
+                                <td>BMW 430i</td>
+                                <td>2024-01-16</td>
+                                <td>2024-01-18</td>
+                                <td>AED 1,000</td>
+                                <td><span class="status-badge status-pending">Pending</span></td>
+                                <td>
+                                    <button class="btn btn-sm btn-success">Approve</button>
+                                    <button class="btn btn-sm btn-danger">Reject</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>#BK003</td>
+                                <td>Mike Wilson</td>
+                                <td>Range Rover Velar</td>
+                                <td>2024-01-14</td>
+                                <td>2024-01-21</td>
+                                <td>AED 4,200</td>
+                                <td><span class="status-badge status-confirmed">Confirmed</span></td>
+                                <td>
+                                    <button class="btn btn-sm btn-primary">View</button>
+                                    <button class="btn btn-sm btn-warning">Edit</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>#BK004</td>
+                                <td>Emma Davis</td>
+                                <td>Nissan Patrol</td>
+                                <td>2024-01-12</td>
+                                <td>2024-01-15</td>
+                                <td>AED 2,400</td>
+                                <td><span class="status-badge status-cancelled">Completed</span></td>
+                                <td>
+                                    <button class="btn btn-sm btn-primary">View</button>
+                                    <button class="btn btn-sm btn-danger">Invoice</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>#BK005</td>
+                                <td>Robert Brown</td>
+                                <td>Mercedes A220</td>
+                                <td>2024-01-18</td>
+                                <td>2024-01-22</td>
+                                <td>AED 1,600</td>
+                                <td><span class="status-badge status-cancelled">Cancelled</span></td>
+                                <td>
+                                    <button class="btn btn-sm btn-primary">View</button>
+                                    <button class="btn btn-sm btn-danger">Delete</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="admin-script.js"></script>
+    <script src="admin-login.js"></script>
+</html>

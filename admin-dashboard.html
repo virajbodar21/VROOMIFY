@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - VROOMIFY Admin</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="admin-style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+    <div class="admin-container">
+    
+        <div class="admin-sidebar">
+            <div class="sidebar-header">
+                <h2><i class="fas fa-car"></i> VROOMIFY Admin</h2>
+            </div>
+            <nav class="sidebar-menu">
+                <a href="admin-dashboard.html" class="menu-item active">
+                    <i class="fas fa-tachometer-alt"></i>
+                    <span class="menu-text">Dashboard</span>
+                </a>
+                <a href="admin-cars.html" class="menu-item">
+                    <i class="fas fa-car"></i>
+                    <span class="menu-text">Car Fleet</span>
+                </a>
+                <a href="admin-bookings.html" class="menu-item">
+                    <i class="fas fa-calendar-check"></i>
+                    <span class="menu-text">Bookings</span>
+                </a>
+                <a href="admin-customers.html" class="menu-item">
+                    <i class="fas fa-users"></i>
+                    <span class="menu-text">Customers</span>
+                </a>
+                <a href="admin-settings.html" class="menu-item">
+                    <i class="fas fa-cog"></i>
+                    <span class="menu-text">Settings</span>
+                </a>
+                <a href="index.html" class="menu-item">
+                    <i class="fas fa-globe"></i>
+                    <span class="menu-text">View Website</span>
+                </a>
+                <a href="#" class="menu-item">
+                    <i class="fas fa-sign-out-alt"></i>
+                    <span class="menu-text">Logout</span>
+                </a>
+            </nav>
+        </div>
+        <div class="admin-main">
+            <header class="admin-header">
+                <div class="header-left">
+                    <h1>Dashboard</h1>
+                </div>
+                <div class="header-right">
+                    <div class="user-info">
+                        <div class="user-avatar">AJ</div>
+                        <span>Admin User</span>
+                    </div>
+                </div>
+            </header>
+
+            <div class="admin-content">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-car"></i>
+                        </div>
+                        <div class="stat-value">24</div>
+                        <div class="stat-label">Total Cars</div>
+                    </div>
+                    <div class="stat-card success">
+                        <div class="stat-icon">
+                            <i class="fas fa-calendar-check"></i>
+                        </div>
+                        <div class="stat-value">18</div>
+                        <div class="stat-label">Active Bookings</div>
+                    </div>
+                    <div class="stat-card warning">
+                        <div class="stat-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="stat-value">42</div>
+                        <div class="stat-label">Total Customers</div>
+                    </div>
+                    <div class="stat-card danger">
+                        <div class="stat-icon">
+                            <i class="fas fa-exclamation-circle"></i>
+                        </div>
+                        <div class="stat-value">3</div>
+                        <div class="stat-label">Pending Approvals</div>
+                    </div>
+                </div>
+
+                <div class="data-table">
+                    <div class="table-header">
+                        <h3>Recent Bookings</h3>
+                        <div class="table-actions">
+                            <a href="admin-bookings.html" class="btn btn-primary">View All</a>
+                        </div>
+                    </div>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Booking ID</th>
+                                <th>Customer</th>
+                                <th>Car</th>
+                                <th>Pickup Date</th>
+                                <th>Return Date</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>#BK001</td>
+                                <td>John Smith</td>
+                                <td>Mercedes G Wagon</td>
+                                <td>2024-01-15</td>
+                                <td>2024-01-20</td>
+                                <td><span class="status-badge status-confirmed">Confirmed</span></td>
+                                <td>
+                                    <button class="btn btn-sm btn-primary">View</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>#BK002</td>
+                                <td>Sarah Johnson</td>
+                                <td>BMW 430i</td>
+                                <td>2024-01-16</td>
+                                <td>2024-01-18</td>
+                                <td><span class="status-badge status-pending">Pending</span></td>
+                                <td>
+                                    <button class="btn btn-sm btn-warning">Approve</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>#BK003</td>
+                                <td>Mike Wilson</td>
+                                <td>Range Rover Velar</td>
+                                <td>2024-01-14</td>
+                                <td>2024-01-21</td>
+                                <td><span class="status-badge status-confirmed">Confirmed</span></td>
+                                <td>
+                                    <button class="btn btn-sm btn-primary">View</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="admin-card">
+                    <div class="card-header">
+                        <h3>Quick Actions</h3>
+                    </div>
+                    <div class="card-body">
+                        <div style="display: flex; gap: 15px; flex-wrap: wrap;">
+                            <a href="admin-cars.html" class="btn btn-primary">
+                                <i class="fas fa-plus"></i> Add New Car
+                            </a>
+                            <a href="admin-bookings.html" class="btn btn-success">
+                                <i class="fas fa-calendar-plus"></i> Create Booking
+                            </a>
+                            <a href="admin-customers.html" class="btn btn-warning">
+                                <i class="fas fa-user-plus"></i> Add Customer
+                            </a>
+                            <a href="#" class="btn btn-danger">
+                                <i class="fas fa-chart-bar"></i> Generate Report
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="admin-script.js"></script>
+    <script src="admin-login.js"></script>
+</body>
+
+</html>
